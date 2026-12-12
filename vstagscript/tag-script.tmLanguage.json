@@ -23,7 +23,7 @@
       "name": "keyword.control.tag-script"
     },
     {
-      "match": "(?i)(?<![\\w.\\x{0590}-\\x{05ff}])(BEFORE|AFTER|START|ADDR|LIST|AND|DIV|MOD|NOT|IN|OF|OR)(?![\\w.\\x{0590}-\\x{05ff}])",
+      "match": "(?i)(?<![\\w.\\x{0590}-\\x{05ff}])(BEFORE|AFTER|START|ADDR|LIST|AND|DIV|MOD|NOT|IS|OF|OR)(?![\\w.\\x{0590}-\\x{05ff}])",
       "name": "keyword.operator.word.tag-script"
     },
     {
@@ -31,7 +31,7 @@
       "name": "constant.language.tag-script"
     },
     {
-      "match": "(?i)(?<![\\w.\\x{0590}-\\x{05ff}])(CHARS|WORDS|LINES|PARAS|PAGES|LAST|THIS|CHAR|WORD|LINE|PARA|PAGE)(?![\\w.\\x{0590}-\\x{05ff}])",
+      "match": "(?i)(?<![\\w.\\x{0590}-\\x{05ff}])(SELECTION|CHARS|WORDS|LINES|PARAS|PAGES|LAST|THIS|CHAR|WORD|LINE|PARA|PAGE)(?![\\w.\\x{0590}-\\x{05ff}])",
       "name": "support.variable.unit.tag-script"
     },
     {
