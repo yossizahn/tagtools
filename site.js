@@ -32,7 +32,8 @@ In Tag, OK writes WINPDF.INI in the Tag folder.`,indexDoc:`
 </ul>
 <h2>Install</h2>
 <div class="cta"><button class="default" data-act="downloadVs">Download VSC TagScript ${CONFIG.vsVersion}</button></div>
-<p>Then in VS Code: Extensions \u203A \u2026 \u203A <b>Install from VSIX</b>, and pick the downloaded <code>vsc-tagscript-${CONFIG.vsVersion}.vsix</code>. For Windows.</p>
+<p>Then in VS Code: Extensions \u203A \u2026 \u203A <b>Install from VSIX</b>, and pick the downloaded <code>vsc-tagscript-${CONFIG.vsVersion}.vsix</code>. Or, in a command prompt: <code>code --install-extension vsc-tagscript-${CONFIG.vsVersion}.vsix</code>. For Windows.</p>
+<p><b>Don't double-click the .vsix file.</b> If Visual Studio is installed, Windows opens the file in Visual Studio's installer, which stops with \u201COne or more extensions are for Visual Studio Code\u201D. Install it from inside VS Code, as above.</p>
 <h2>Improve the help</h2>
 <p>The help on every built-in is open: it lives in <a href="${CONFIG.vsRepo}" target="_blank" rel="noopener">github.com/yossizahn/vsc-tagscript</a>, where corrections and better examples are welcome as pull requests or issues. With the setting <code>tagScript.builtinsFile</code>, VS Code shows your edits as you make them.</p>
 `,nppDoc:`
@@ -166,7 +167,8 @@ WINPDF.DLL, \u05D4\u05DE\u05D3\u05E4\u05E1\u05EA "Tag PDF" \u05D5\u05E7\u05D5\u0
 </ul>
 <h2>\u05D4\u05EA\u05E7\u05E0\u05D4</h2>
 <div class="cta"><button class="default" data-act="downloadVs">\u05D4\u05D5\u05E8\u05D3 \u05D0\u05EA VSC TagScript ${CONFIG.vsVersion}</button></div>
-<p>\u05D0\u05D7\u05E8 \u05DB\u05DA \u05D1-VS Code: Extensions \u203A \u2026 \u203A <b>Install from VSIX</b>, \u05D5\u05D1\u05D7\u05E8\u05D5 \u05D0\u05EA \u05D4\u05E7\u05D5\u05D1\u05E5 \u05E9\u05D4\u05D5\u05E8\u05D3, <code>vsc-tagscript-${CONFIG.vsVersion}.vsix</code>. \u05DC-Windows.</p>
+<p>\u05D0\u05D7\u05E8 \u05DB\u05DA \u05D1-VS Code: Extensions \u203A \u2026 \u203A <b>Install from VSIX</b>, \u05D5\u05D1\u05D7\u05E8\u05D5 \u05D0\u05EA \u05D4\u05E7\u05D5\u05D1\u05E5 \u05E9\u05D4\u05D5\u05E8\u05D3, <code>vsc-tagscript-${CONFIG.vsVersion}.vsix</code>. \u05D0\u05D5 \u05D1\u05E9\u05D5\u05E8\u05EA \u05D4\u05E4\u05E7\u05D5\u05D3\u05D4: <code>code --install-extension vsc-tagscript-${CONFIG.vsVersion}.vsix</code>. \u05DC-Windows.</p>
+<p><b>\u05D0\u05DC \u05EA\u05DC\u05D7\u05E6\u05D5 \u05DC\u05D7\u05D9\u05E6\u05D4 \u05DB\u05E4\u05D5\u05DC\u05D4 \u05E2\u05DC \u05E7\u05D5\u05D1\u05E5 \u05D4-vsix.</b> \u05D0\u05DD Visual Studio \u05DE\u05D5\u05EA\u05E7\u05DF, Windows \u05E4\u05D5\u05EA\u05D7 \u05D0\u05EA \u05D4\u05E7\u05D5\u05D1\u05E5 \u05D1\u05DE\u05EA\u05E7\u05D9\u05DF \u05E9\u05DC Visual Studio, \u05E9\u05E0\u05E2\u05E6\u05E8 \u05E2\u05DD \u05D4\u05D4\u05D5\u05D3\u05E2\u05D4 \u201COne or more extensions are for Visual Studio Code\u201D. \u05D4\u05EA\u05E7\u05D9\u05E0\u05D5 \u05DE\u05EA\u05D5\u05DA VS Code, \u05DB\u05DE\u05D5 \u05E9\u05DE\u05EA\u05D5\u05D0\u05E8 \u05DC\u05DE\u05E2\u05DC\u05D4.</p>
 <h2>\u05E9\u05E4\u05E8\u05D5 \u05D0\u05EA \u05D4\u05E2\u05D6\u05E8\u05D4</h2>
 <p>\u05D4\u05E2\u05D6\u05E8\u05D4 \u05E2\u05DC \u05DB\u05DC \u05E4\u05E7\u05D5\u05D3\u05D4 \u05E4\u05EA\u05D5\u05D7\u05D4 \u05DC\u05DB\u05D5\u05DC\u05DD: \u05D4\u05D9\u05D0 \u05E0\u05DE\u05E6\u05D0\u05EA \u05D1-<a href="${CONFIG.vsRepo}" target="_blank" rel="noopener">github.com/yossizahn/vsc-tagscript</a>, \u05D5\u05EA\u05D9\u05E7\u05D5\u05E0\u05D9\u05DD \u05D5\u05D3\u05D5\u05D2\u05DE\u05D0\u05D5\u05EA \u05D8\u05D5\u05D1\u05D5\u05EA \u05D9\u05D5\u05EA\u05E8 \u05D9\u05EA\u05E7\u05D1\u05DC\u05D5 \u05D1\u05D1\u05E8\u05DB\u05D4 \u05DB-pull request \u05D0\u05D5 \u05DB-issue. \u05E2\u05DD \u05D4\u05D4\u05D2\u05D3\u05E8\u05D4 <code>tagScript.builtinsFile</code>, VS Code \u05DE\u05E6\u05D9\u05D2 \u05D0\u05EA \u05D4\u05E9\u05D9\u05E0\u05D5\u05D9\u05D9\u05DD \u05E9\u05DC\u05DB\u05DD \u05EA\u05D5\u05DA \u05DB\u05D3\u05D9 \u05E2\u05E8\u05D9\u05DB\u05D4.</p>
 `,nppDoc:`
